@@ -1,1 +1,1 @@
-Welcome to the user_impersonate2 wiki!
+* [Rails 4 tutorial](Rails 4 tutorial)
