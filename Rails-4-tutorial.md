@@ -1,8 +1,13 @@
 ### Overview
 
 This document provides step-by-step instructions describing how to build a
-Rails 4.0.2 app from scratch which incorporates user authentication using [Devise](https://github.com/plataformatec/devise)
+Rails 4.0.2 app from scratch incorporating user authentication using [Devise](https://github.com/plataformatec/devise)
 and user impersonation via the [`user_impersonate2`](https://github.com/rcook/user_impersonate2) gem.
+
+Related materials:
+
+* [Sample app](https://github.com/rcook/user_impersonate2-tutorial-sample-app)
+* [Step-by-step instructions for building sample app](https://github.com/rcook/user_impersonate2-tutorial-notes)
 
 ### 0. Create the application
 
